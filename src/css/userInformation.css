@@ -1,0 +1,23 @@
+.user-list {
+  width: 50%;
+  height: 120px;
+  background: linear-gradient(135deg, #0f2027, #203a43);
+  color: #fff;
+  border-radius: 12px;
+  margin: 20px auto;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+  transition: all 0.3s ease;
+}
+
+.user-list:hover {
+  transform: scale(1.04);
+  background: linear-gradient(135deg, #203a43, #0f2027);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.8);
+}
+
+.user-list p {
+  font-size: 18px;
+  font-weight: 800;
+  margin: 8px 0;
+}

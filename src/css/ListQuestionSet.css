@@ -1,0 +1,61 @@
+
+h2 {
+  font-size: 3rem;
+  margin-bottom: 30px;
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+}
+
+ul {
+  list-style: none;
+  width: 90%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 0;
+}
+
+.question {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 20px;/* semi-transparent dark card */
+  border-radius: 12px;
+  color: #0ff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 0 10px #0ff, 0 0 10px #0ff;
+  transition: all 0.3s ease;
+}
+.question li{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.question:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 20px #0ff, 0 0 20px #0ff;
+}
+
+.question p {
+  margin: 0;
+  font-size: 18px;
+}
+
+.question button {
+  padding: 8px 15px;
+  
+  background: #0ff;
+  border: none;
+  border-radius: 8px;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.question button:hover {
+    color: white;
+  background: #137f8e;
+}

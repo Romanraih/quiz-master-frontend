@@ -1,0 +1,67 @@
+h1 {
+  font-size: 3rem;
+  margin-bottom: 30px;
+  text-shadow: 0 0 10px rgb(255, 255, 255), 0 0 20px rgb(95, 176, 177);
+}
+.qn{
+    width: 100%;
+  margin-bottom: 20px;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.4); /* semi-transparent dark card */
+  border-radius: 12px;
+  color: rgb(175, 209, 120);
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 0 10px #0ff, 0 0 10px #0ff;
+  transition: all 0.3s ease;
+  flex-direction: column;
+}
+
+.qn-text{
+    font-size: 40px;
+    border-bottom: 1px solid white;
+    padding-bottom: 10px;
+}
+input[type="checkbox"] {
+  accent-color: cyan; 
+}
+
+.option{
+    margin-top: 20px;
+    font-size: 30px
+}
+
+
+.quiz{
+  width: 50%;
+}
+
+.answer-btn{
+  width: 40%;
+  padding: 14px 0;
+  background: #00ffff;
+  color: #000;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.answer-btn:hover {
+  background: #00e0e0;
+  box-shadow: 0 0 20px #00ffff;
+  transform: scale(1.05);
+}
+
+
+
+.result {
+  text-align: center;
+  align-self: center;
+  font-size: 58px;
+  color: #0ff;
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+  margin-top: 40px;
+}

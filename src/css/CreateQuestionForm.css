@@ -1,0 +1,193 @@
+/* CreateQuestionForm.css */
+.container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+  }
+  
+  .container h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 0 0 10px #ffffff, 0 0 20px #00e0e0, 0 0 40px #00bfbf;
+  }
+  
+  label {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #00ffff;
+
+  }
+
+  .title {
+    border-bottom: 2px solid #00ffff; /* cyan line */
+    padding-bottom: 5px;             /* space between text and line */
+    margin-bottom: 20px;             /* space after line */
+  }
+  
+  .question-title, .question-txt {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1rem;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+  }
+  
+  
+  .question-title:focus, .question-txt:focus {
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 0 10px #00ffff;
+  }
+  
+  .question-btn {
+    width: 100%;
+    padding: 1rem 0;
+    background: #00ffff;
+    color: #000;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-top: 2rem;
+  }
+  
+  .question-btn:hover {
+    background: #00e0e0;
+    box-shadow: 0 0 20px #00ffff;
+    transform: scale(1.02);
+  }
+  
+  .question-rv-btn {
+    padding: 0.7rem 1.2rem;
+    background: #ff0066;
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-left: 1rem;
+  }
+  
+  .question-rv-btn:hover {
+    background: #e00056;
+    box-shadow: 0 0 15px #ff0066;
+  }
+  
+  input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #00ffff;
+    border-radius: 4px;
+    background-color: rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    position: relative;
+    margin-right: 10px;
+    box-shadow: 0 0 5px #00ffff;
+  }
+  
+  input[type="checkbox"]:checked {
+    background-color: #00ffff;
+    box-shadow: 0 0 10px #00ffff;
+  }
+  
+  input[type="checkbox"]:checked::after {
+    content: "✓";
+    position: absolute;
+    color: #000;
+    font-weight: bold;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+  
+  /* Choice input fields */
+  .choice-txt {
+    padding: 0.8rem;
+    font-size: 0.9rem;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    transition: all 0.3s ease;
+    margin: 0 0.5rem;
+    width: 200px;
+  }
+  
+  .choice-txt:focus {
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 0 8px #00ffff;
+  }
+  
+  /* Add buttons styling */
+  button[type="button"] {
+    padding: 0.8rem 1.2rem;
+    background: rgba(0, 255, 255, 0.2);
+    color: #00ffff;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border: 1px solid rgba(0, 255, 255, 0.5);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin: 1rem 0.5rem;
+  }
+  
+  button[type="button"]:hover {
+    background: rgba(0, 255, 255, 0.3);
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+  }
+  
+  .remove-btn {
+    padding: 0.6rem 1rem;
+    background: rgba(255, 0, 102, 0.2);
+    color: #ff0066;
+    font-size: 0.8rem;
+    border: 1px solid rgba(255, 0, 102, 0.5);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-left: 0.8rem;
+  }
+  
+  .remove-btn:hover {
+    background: rgba(255, 0, 102, 0.3);
+    box-shadow: 0 0 10px rgba(255, 0, 102, 0.5);
+  }
+  
+  .questions-container > div {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin: 1.5rem 0;
+    border: 1px solid rgba(0, 255, 255, 0.2);
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+  }
+  
+  .choices-container > div {
+    display: flex;
+    align-items: center;
+    margin: 0.8rem 0;
+    padding: 0.8rem;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 6px;
+    border: 1px solid rgba(0, 255, 255, 0.1);
+  }
+  
+  
+ 
